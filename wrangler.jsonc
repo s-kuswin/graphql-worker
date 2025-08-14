@@ -1,0 +1,15 @@
+{
+  "$schema": "https://developers.cloudflare.com/workers/_worker.json",
+  "name": "graphql-worker2",
+  "main": "src/index.ts",
+  "compatibility_date": "2024-09-26",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "vars": {
+    "DEEPSEEK_API_KEY": "sk-e2a6ce39d58e403390cdb5d0d4066838",
+    "DEEPSEEK_BASE_URL": "https://api.deepseek.com/v1",
+    "DEEPSEEK_MODEL": "deepseek-chat"
+  }
+  // 注意：在生产环境中，DEEPSEEK_API_KEY 应通过 secret 管理: wrangler secret put DEEPSEEK_API_KEY
+}

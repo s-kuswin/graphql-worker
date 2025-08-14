@@ -1,0 +1,23 @@
+{
+	"name": "graphql-worker2",
+	"version": "0.0.0",
+	"private": true,
+	"scripts": {
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev",
+		"start": "wrangler dev",
+		"test": "vitest",
+		"cf-typegen": "wrangler types"
+	},
+	"dependencies": {
+    "@apollo/server": "^4.10.0",
+    "@as-integrations/cloudflare-workers": "^1.0.0",
+    "graphql": "^16.11.0"
+  },
+	"devDependencies": {
+		"@cloudflare/vitest-pool-workers": "^0.8.19",
+		"typescript": "^5.5.2",
+		"vitest": "~3.2.0",
+		"wrangler": "^4.29.0"
+	}
+}
